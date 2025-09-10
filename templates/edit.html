@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="En">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Barang</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+<div class="container">
+    <h1 class="title">Edit Barang</h1>
+    <form method="post" class="form">
+        <label>Nama Barang</label>
+        <input type="text" name="produk" value="{{ book.produk }}" required>
+        <label>Harga</label>
+        <input type="text" name="harga" value="{{ book.harga}}" required>
+        <label>Stok</label>
+        <input type="text" name="stok" value="{{ book.stok}}" required>
+        <label>Deskripsi </label>
+        <input type="text" name="deskripsi" value="{{ book.deskripsi}}" required>
+        <div class="form-action">
+        <button type="submit" class="btn primary">Update</button>
+        <a href="{{ url_for('index') }}"><button type="button" class="btn">Kembali</button></a>
+        </div>
+        </form>
+</div>
+</body>
+</html>
